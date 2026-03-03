@@ -85,4 +85,4 @@ signadot-agentic-demo/
 
 ---
 
-Built by [Fidele Dossou](https://github.com/YOUR_USERNAME) — Backend Developer exploring DevOps & AI infrastructure.
+Please report any bug if you find.
